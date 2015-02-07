@@ -36,8 +36,8 @@ Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskel
 
 ### Koodikatselmointien aikataulu
 
-* Viikolla 3 koodikatselmoinnin deadline on keskiviikkona 28.1 klo 23:00
-* Viikolla 5 koodikatselmoinnin deadline on keskiviikkona 11.2 klo 23:00
+* Viikolla 3 koodikatselmoinnin deadline on torstaina 27.3 klo 23:00
+* Viikolla 5 koodikatselmoinnin deadline on torstaina 10.4 klo 23:00
 
 Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnuntaina. 
 
