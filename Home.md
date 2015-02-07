@@ -10,7 +10,7 @@ Opiskelija voi ilmoittautua uutena opiskelijana kurssille vain yhteen kertaan. K
 
 Kurssi päättyy pakolliseen <a href="http://advancedkittenry.github.io/aikataulu/demo.html">demotilaisuuteen</a>, jossa jokainen esittelee projektinsa muille.
 
-**Kurssi alkaa pakollisella aloitusluennolla ma 12.1. klo 16-18 luokassa D122.**
+**Kurssi alkaa pakollisella aloitusluennolla ma 9.3. klo 16-18 luokassa D122.**
 
 ## Kurssimateriaalit
 
@@ -56,9 +56,8 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23. Demon ajankohtaa ei ole vielä päätetty.
 
 ## Ajankohtaista
-
-* Ohjaus tiistaina 27.1 klo 16-17 on siirretty keskiviikolle 28.1 klo 15-16 (luokassa BK107)  
-* Aloitusluento pidetään ma 12.1. klo 16-18 luokassa D122.
+ 
+* Aloitusluento pidetään ma 9.3. klo 16-18 luokassa D122.
 
 # Ohjaus
 
