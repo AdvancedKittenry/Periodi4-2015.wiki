@@ -45,7 +45,7 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
-| **aloitusluento** 16-18 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 1** :exclamation: |
+| aloitusluento 16-18 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 1** :exclamation: |
 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 2** :exclamation: |
 | :sleeping: | :sleeping:  | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | :sleeping: | :sleeping: | **palautus 3** :exclamation: |
 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 4** :exclamation: |
