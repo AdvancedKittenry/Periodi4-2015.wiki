@@ -47,7 +47,7 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
 | **aloitusluento** 16-18 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 1** :exclamation: |
 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 2** :exclamation: |
-| :sleeping: | :sleeping:  | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> ohjaus 15-16 | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 3** :exclamation: |
+| :sleeping: | :sleeping:  | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | :sleeping: | :sleeping: | **palautus 3** :exclamation: |
 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | :sleeping: | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | :sleeping: | :sleeping: | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | :sleeping: | :sleeping: | :sleeping: |
