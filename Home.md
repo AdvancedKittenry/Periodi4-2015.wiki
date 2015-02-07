@@ -45,13 +45,13 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
-| **aloitusluento** 16-18 | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 1** :exclamation: |
-| :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 2** :exclamation: |
+| **aloitusluento** 16-18 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 1** :exclamation: |
+| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 2** :exclamation: |
 | :sleeping: | :sleeping:  | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> ohjaus 15-16 | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 3** :exclamation: |
-| :sleeping: | ohjaus 16-17 | :sleeping: | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 4** :exclamation: |
-| :sleeping: | ohjaus 16-17 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | ohjaus 14-16 | :sleeping: | **palautus 5** :exclamation: |
-| :sleeping: | ohjaus 16-17 | :sleeping: | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | ohjaus 14-16 | :sleeping: | :sleeping: |
-| :sleeping: | ohjaus 16-17 | :sleeping: | ohjaus 14-16 | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> | :sleeping: | :sleeping: |
+| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 4** :exclamation: |
+| :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">koodikatselmointi</a> | :sleeping: | :sleeping: | :sleeping: | **palautus 5** :exclamation: |
+| :sleeping: | :sleeping: | :sleeping: | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | :sleeping: | :sleeping: | :sleeping: |
+| :sleeping: | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> | :sleeping: | :sleeping: |
 
 Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23. Demon ajankohtaa ei ole vielä päätetty.
 
