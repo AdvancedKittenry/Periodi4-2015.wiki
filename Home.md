@@ -14,7 +14,7 @@ Kurssi päättyy pakolliseen <a href="http://advancedkittenry.github.io/aikataul
 
 ## Kurssimateriaalit
 
-:point_right: **<a href="http://tsoha.github.io">PHP-materiaali.</a>** Tämän materiaalin avulla opit tekemään selkeitä ja moderneja web-sovelluksia PHP-ohjelmointiekielellä käyttäen sen tärkeimpiä kirjastoja. **Tämän materiaaliin noudattaminen on suositeltavaa**.
+:point_right: **<a href="http://tsoha.github.io">PHP-materiaali.</a>** Tämän materiaalin avulla opit tekemään selkeitä ja moderneja web-sovelluksia PHP-ohjelmointiekielellä käyttäen sen tärkeimpiä kirjastoja.
 
 :point_right: **<a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali.</a>** Tämän materiaalin avulla opit tekemään web-sovelluksia Javalla.
 
