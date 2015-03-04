@@ -14,7 +14,7 @@ Kurssi päättyy pakolliseen <a href="http://advancedkittenry.github.io/aikataul
 
 ## Kurssimateriaalit
 
-:point_right: **<a href="http://tsoha.github.io">PHP-materiaali.</a>** Tämän materiaalin avulla opit tekemään moderneja web-sovelluksia PHP-ohjelmointiekielellä käyttäen sen tärkeimpiä kirjastoja.
+:point_right: **<a href="http://tsoha.github.io">PHP-materiaali.</a>** Tämän materiaalin avulla opit tekemään selkeitä ja moderneja web-sovelluksia PHP-ohjelmointiekielellä käyttäen sen tärkeimpiä kirjastoja. **Tämän materiaaliin noudattaminen on suositeltavaa**.
 
 :point_right: **<a href="http://advancedkittenry.github.io/koodaaminen/java/index.html">Java-materiaali.</a>** Tämän materiaalin avulla opit tekemään web-sovelluksia Javalla.
 
@@ -36,8 +36,8 @@ Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskel
 
 ### Koodikatselmointien aikataulu
 
-* Viikolla 3 koodikatselmoinnin deadline on torstaina 27.3 klo 23:00
-* Viikolla 5 koodikatselmoinnin deadline on torstaina 10.4 klo 23:00
+* Viikolla 3 koodikatselmoinnin deadline on torstaina 26.3 klo 23:00
+* Viikolla 5 koodikatselmoinnin deadline on torstaina 9.4 klo 23:00
 
 Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnuntaina. 
 
@@ -63,11 +63,11 @@ Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka v
 
 :exclamation: **Ongelmien kanssa ei saa olla yksin! Jos on kysyttävää, tulee ohjaukseen, lähetä viestiä irkissä (joko suoraan ohjaajalle tai #tsoha2015 kanavalle), tai lähetä ohjaajalle sähköpostia** :exclamation:
 
-Kurssin ohjaukset pidetään **luokassa BK107** tiistaisin klo 16-17 ja perjantaisin klo 14-16. 
+Kurssin ohjaukset pidetään **luokassa BK107** tba. 
 
 ## Ohjaaja
 
-* Kalle Ilves (tiistaisin klo 16-17 ja perjantaisin klo 14-16)
+* Kalle Ilves (tba)
  * email: kalle.ilves@helsinki.fi
  * irc: kaltsoon
 
