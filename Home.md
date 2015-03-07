@@ -71,6 +71,6 @@ Kurssin ohjaukset pidetään **luokassa BK107** tba.
  * email: kalle.ilves@helsinki.fi
  * irc: kaltsoon
 
-## IRC-kanva
+## IRC-kanava
 
 Kurssin irc-kanava on #tsoha2015
