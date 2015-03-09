@@ -63,7 +63,7 @@ Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka v
 
 :exclamation: **Ongelmien kanssa ei saa olla yksin! Jos on kysyttävää, tulee ohjaukseen, lähetä viestiä irkissä (joko suoraan ohjaajalle tai #tsoha2015 kanavalle), tai lähetä ohjaajalle sähköpostia** :exclamation:
 
-Kurssin ohjaukset pidetään **luokassa BK107** tba. 
+Kurssin ohjaukset pidetään **luokassa BK107** tiistaisin, torstaisin ja perjantaisin klo 14-16.
 
 ## Ohjaajat
 
