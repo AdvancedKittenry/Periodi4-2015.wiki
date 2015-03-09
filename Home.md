@@ -51,7 +51,7 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | :sleeping: | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: |
-| <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> | :sleeping: | :sleeping: |
+| <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> |
 
 Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23. Demon ajankohtaa ei ole vielä päätetty.
 
