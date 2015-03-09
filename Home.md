@@ -45,12 +45,12 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
-| aloitusluento 16-18 | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 1** :exclamation: |
-| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 2** :exclamation: |
-| :sleeping: | ohjaus 14-16  | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 3** :exclamation: |
-| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 4** :exclamation: |
-| :sleeping: | ohjaus 14-16 | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 5** :exclamation: |
-| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 14-16 | :sleeping: | :sleeping: |
+| aloitusluento 16-18 | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 1** :exclamation: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 2** :exclamation: |
+| :sleeping: | ohjaus 14-16  | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 3** :exclamation: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 4** :exclamation: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 5** :exclamation: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | :sleeping: |
 | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> |
 
 Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23. Demon ajankohtaa ei ole vielä päätetty.
@@ -63,7 +63,7 @@ Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka v
 
 :exclamation: **Ongelmien kanssa ei saa olla yksin! Jos on kysyttävää, tulee ohjaukseen, lähetä viestiä irkissä (joko suoraan ohjaajalle tai #tsoha2015 kanavalle), tai lähetä ohjaajalle sähköpostia** :exclamation:
 
-Kurssin ohjaukset pidetään **luokassa BK107** tiistaisin, torstaisin ja perjantaisin klo 14-16.
+Kurssin ohjaukset pidetään **luokassa BK107** tiistaisin, torstaisin klo 14-16 ja perjantaisin klo 12-14.
 
 ## Ohjaajat
 
@@ -73,7 +73,7 @@ Kurssin ohjaukset pidetään **luokassa BK107** tiistaisin, torstaisin ja perjan
 * Marko Haaranta (ohjaus torstai klo 14-16)
  * email: marko.haaranta@helsinki.fi
  * irc: markhaa
-* Nikke Kostiainen (tba)
+* Nikke Kostiainen (ohjaus perjantai klo 12-14 (alustava))
  * email: nikke.kostiainen@helsinki.fi
  * irc: NikG
 
