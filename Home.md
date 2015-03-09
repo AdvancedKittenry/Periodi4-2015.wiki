@@ -46,11 +46,11 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 | Ma | Ti | Ke | To | Pe | La | Su |
 | --------- | ------- | ----------- | ------- | --------- | -------- | --------- |
 | aloitusluento 16-18 | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 1** :exclamation: |
-| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 2** :exclamation: |
-| :sleeping: | :sleeping:  | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | :sleeping: | :sleeping: | **palautus 3** :exclamation: |
-| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | **palautus 4** :exclamation: |
-| :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | :sleeping: | :sleeping: | **palautus 5** :exclamation: |
-| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 2** :exclamation: |
+| :sleeping: | ohjaus 14-16  | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 3** :exclamation: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 4** :exclamation: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> ohjaus 14-16 | ohjaus 14-16 | :sleeping: | **palautus 5** :exclamation: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 14-16 | :sleeping: | :sleeping: |
 | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> |
 
 Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23. Demon ajankohtaa ei ole vielä päätetty.
