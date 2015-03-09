@@ -67,9 +67,15 @@ Kurssin ohjaukset pidetään **luokassa BK107** tba.
 
 ## Ohjaaja
 
-* Kalle Ilves (tba)
+* Kalle Ilves (ohjaus tiistaisin klo 14-16)
  * email: kalle.ilves@helsinki.fi
  * irc: kaltsoon
+* Marko Haaranta (tba)
+ * email: marko.haaranta@helsinki.fi
+ * irc: markhaa
+* Nikke Kostiainen (tba)
+ * email: nikke.kostiainen@helsinki.fi
+ * irc: NikG
 
 ## IRC-kanava
 
