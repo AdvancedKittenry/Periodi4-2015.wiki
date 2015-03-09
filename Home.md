@@ -65,7 +65,7 @@ Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka v
 
 Kurssin ohjaukset pidetään **luokassa BK107** tba. 
 
-## Ohjaaja
+## Ohjaajat
 
 * Kalle Ilves (ohjaus tiistaisin klo 14-16)
  * email: kalle.ilves@helsinki.fi
