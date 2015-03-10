@@ -12,6 +12,8 @@ Kurssi päättyy pakolliseen <a href="http://advancedkittenry.github.io/aikataul
 
 **Kurssi alkaa pakollisella aloitusluennolla ma 9.3. klo 16-18 luokassa D122.**
 
+:point_right: **<a href="https://docs.google.com/presentation/d/1bTKJ_oYqI0KgV2g4l-KQNqs0BrMMhPtkbLmDYbfY6FA/edit?usp=sharing">Aloitusluennon kalvot</a>**
+
 ## Kurssimateriaalit
 
 :point_right: **<a href="http://tsoha.github.io">PHP-materiaali.</a>** Tämän materiaalin avulla opit tekemään selkeitä ja moderneja web-sovelluksia PHP-ohjelmointiekielellä käyttäen sen tärkeimpiä kirjastoja.
