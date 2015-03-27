@@ -39,7 +39,7 @@ Kurssilla järjestetään kaksi vapaaehtoista koodikatselmointia, joissa opiskel
 ### Koodikatselmointien aikataulu
 
 * Viikolla 3 koodikatselmoinnin deadline on lauantaina 28.3 klo 23:00
-* Viikolla 5 koodikatselmoinnin deadline on torstaina 9.4 klo 23:00
+* Viikolla 5 koodikatselmoinnin deadline on torstaina 16.4 klo 23:00
 
 Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnuntaina. 
 
@@ -50,6 +50,7 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 | aloitusluento 16-18 | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 1** :exclamation: |
 | :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 2** :exclamation: |
 | :sleeping: | ohjaus 14-16  | :sleeping: |  ohjaus 14-16 | ohjaus 12-14 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | **palautus 3** :exclamation: |
+| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping:  | :sleeping: |
 | :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | ohjaus 14-16 | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> ohjaus 14-16 | ohjaus 12-14 | :sleeping: | :sleeping: |
