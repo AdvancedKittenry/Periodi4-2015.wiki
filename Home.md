@@ -50,8 +50,8 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 | aloitusluento 16-18 | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 1** :exclamation: |
 | :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 2** :exclamation: |
 | :sleeping: | ohjaus 14-16  | :sleeping: |  ohjaus 14-16 | ohjaus 12-14 | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> | **palautus 3** :exclamation: |
-| :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping:  | :sleeping: |
-| :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 4** :exclamation: |
+| :sleeping: | ohjaus 14-16 | :sleeping: | :sleeping: | :sleeping: | :sleeping:  | :sleeping: |
+| :sleeping: | :sleeping: | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 4** :exclamation: |
 | :sleeping: | ohjaus 14-16 | :sleeping: | ohjaus 14-16 | ohjaus 12-14 | :sleeping: | **palautus 5** :exclamation: |
 | :sleeping: | ohjaus 14-16 | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/koodikatselmointi.html">katselmointi</a> ohjaus 14-16 | ohjaus 12-14 | :sleeping: | :sleeping: |
 | <a href="advancedkittenry.github.io/aikataulu/demo.html">demo</a> ??-?? | :sleeping: | :sleeping: | :sleeping: | :sleeping: | :sleeping: | <a href="http://advancedkittenry.github.io/aikataulu/palautus.html">lopullinen palautus</a> |
