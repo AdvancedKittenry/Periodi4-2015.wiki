@@ -59,7 +59,8 @@ Katselmoitavat ovat näkyvissä labtoolissa deadlinea edeltävän viikon sunnunt
 Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka viikon sunnuntaina klo 23. Demon ajankohtaa ei ole vielä päätetty.
 
 ## Ajankohtaista
- 
+
+* **Pääsiäistauon vuoksi 4. palautus on vasta 12.4 klo 23:00! Viikolla 30.3 - 3.4 ohjausta vain 31.3 tiistaina klo 14-16** 
 * Aloitusluento pidetään ma 9.3. klo 16-18 luokassa D122.
 
 # Ohjaus
