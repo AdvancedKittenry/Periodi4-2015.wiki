@@ -60,7 +60,7 @@ Ohjaus pidetään luokassa BK107 ja viikottaisten palautusten deadline on joka v
 
 ## Ajankohtaista
 
-* **<a href="advancedkittenry.github.io/aikataulu/demo.html">Loppudemot</a>** pidetään maanantaina 27.4 14-16 luokassa BK107 ja tiistaina 28.4 14-16 luokassa B221. Valitse itsellesi sopivin aika (tule siis jompaan kumpaan demotilaisuuteen) ja tule esittelemään sovelluksesi muille.
+* **<a href="http://advancedkittenry.github.io/aikataulu/demo.html">Loppudemot</a>** pidetään maanantaina 27.4 14-16 luokassa BK107 ja tiistaina 28.4 14-16 luokassa B221. Valitse itsellesi sopivin aika (tule siis jompaan kumpaan demotilaisuuteen) ja tule esittelemään sovelluksesi muille.
 * **Pääsiäistauon vuoksi 4. palautus on vasta 12.4 klo 23:00! Viikolla 30.3 - 3.4 ohjausta vain 31.3 tiistaina klo 14-16** 
 * Aloitusluento pidetään ma 9.3. klo 16-18 luokassa D122.
 
